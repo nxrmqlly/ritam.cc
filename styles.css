@@ -69,10 +69,12 @@ a {
 
 a.underline {
     text-decoration: underline;
+    white-space: nowrap;
 }
 
 .highlight {
     color: #ffffff;
+    display: inline-block;
 }
 
 .potraits {
@@ -89,6 +91,11 @@ a.underline {
     width: 100%;
     height: auto;
     object-fit: cover;
+    transition: 100ms ease-in-out;
+
+    &:hover {
+        scale: 0.95;
+    }
 }
 
 a::after {
@@ -109,10 +116,6 @@ a::after {
 .projects {
     margin: 0;
     padding-left: 1.5rem;
-}
-
-.projects li + li {
-    margin-top: 0.5rem;
 }
 
 @media (max-width: 640px) {
