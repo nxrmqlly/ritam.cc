@@ -6,36 +6,39 @@ body {
 
 body {
     background-color: #1c0d0d;
-    max-width: 1000px;
+    max-width: 800px;
     margin: 0 auto;
 }
 
-.content {
-    margin-top: 5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 5rem;
-}
-
-footer {
-    width: 100%;
-    margin: 1rem 0;
-    text-align: center;
-    color: #d99e9e;
-    font-family: "Geist", sans-serif;
-}
-
 .lines {
+    margin-top: 5rem;
+    margin-bottom: 5rem;
     width: 100%;
     display: flex;
     justify-content: space-between;
+
+    & > img {
+        /*needs to be 20% smaller*/
+    }
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
 }
 
 p,
-a {
+a,
+li {
     color: #d99e9e;
-    font-size: 22px;
+    font-size: 18px;
     font-family: "Geist", sans-serif;
+}
+
+a {
+    white-space: normal;
+    overflow-wrap: break-word;
 }
 
 a.underline {
@@ -44,4 +47,29 @@ a.underline {
 
 .highlight {
     color: #ffffff;
+}
+
+.potraits {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    & > img {
+        max-height: 320px;
+    }
+}
+
+a::after {
+    content: "\2060";
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    scale: 1;
+    padding-left: 0em;
+    vertical-align: -0.15em;
+
+    background-color: currentColor;
+
+    -webkit-mask: url("./assets/svg/link.svg") no-repeat center / contain;
+    mask: url("./assets/svg/link.svg") no-repeat center / contain;
 }
